@@ -1,13 +1,14 @@
-API GET request to:
+Perform an API GET request to:
 https://43bhzz3c3f.execute-api.us-east-1.amazonaws.com/v1/data
 
-Use query parameters to query the API.
-Use GET request to query the API. (Docs: https://requests.readthedocs.io/en/latest/user/quickstart/)
+Use query parameters for API querying.
+Utilize a GET request to query the API. (Documentation: https://requests.readthedocs.io/en/latest/user/quickstart/)
 
-Add to headers:
-Authorization: Bearer 1q2w3e4r5t
-Key: Value
+Include the following in the headers:
 
-Trusted lambda(Cleaning): Task 2
-Enriched GLue (Enriching: Add new columns, group data, provide additional info): Task 1, 3, 4
+    {"Authorization": "Bearer 1q2w3e4r5t"}
 
+Trusted Lambda (Cleaning): Task 2
+Enriched Glue (Enriching: Adding new columns, grouping data, providing additional information): Tasks 1, 3, 4
+
+If you have any questions, you can email me or create an issue. I will strive to check the issues tab at least every hour to respond to you as soon as possible.
