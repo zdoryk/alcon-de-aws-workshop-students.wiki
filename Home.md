@@ -9,6 +9,7 @@ Include the following in the headers:
     {"Authorization": "Bearer 1q2w3e4r5t"}
 
 Trusted Lambda (Cleaning): Task 2
+
 Enriched Glue (Enriching: Adding new columns, grouping data, providing additional information): Tasks 1, 3, 4
 
 If you have any questions, you can email me or create an issue. I will strive to check the issues tab at least every hour to respond to you as soon as possible.
