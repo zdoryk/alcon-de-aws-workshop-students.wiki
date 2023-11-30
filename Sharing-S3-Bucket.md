@@ -15,7 +15,7 @@ The setup that worked for me is as follows.
 
 Allowing public access:
 - Go to `Permissions`, unblock *all* in `Block public access`
-- Set `Bucket policy` to this:
+- Replace *bucketname* with your bucket's name and set `Bucket policy` to this:
 
 ```json
 {
