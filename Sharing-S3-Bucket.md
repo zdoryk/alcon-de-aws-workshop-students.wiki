@@ -26,14 +26,14 @@ Allowing public access:
             "Effect": "Allow",
             "Principal": "*",
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::alcon-workshop-data-348390760357/*"
+            "Resource": "arn:aws:s3:::bucketname/*"
         },
         {
             "Sid": "AllowPublicList",
             "Effect": "Allow",
             "Principal": "*",
             "Action": "s3:ListBucket",
-            "Resource": "arn:aws:s3:::alcon-workshop-data-348390760357"
+            "Resource": "arn:aws:s3:::bucketname"
         }
     ]
 }
